@@ -1,52 +1,46 @@
 [
   {
-    "datetime": 1795825378,
+    "datetime": 1796148175,
     "type": "UNOFFICIAL",
-    "version": "24.0.4",
+    "version": "24.0.5",
     "files": [
       {
-        "filename": "SoftOS-24.0.4-20261128-0403-popsicle-ota.zip",
+        "filename": "SoftOS-24.0.5-20261201-2152-popsicle-ota.zip",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:5482:321173,payload.bin:5482:4952702660,payload_properties.txt:4952708200:156,apex_info.pb:2376:1547,care_map.pb:3970:1445,metadata:69:700,metadata.pb:837:1491",
-        "sha256": "3cbac784ccb0cda912fa0abb73c3d13542f5784e648250d48236f488d7baac90",
-        "size": 4952711376,
-        "url": "https://downloads.sourceforge.net/project/softos/24.0.4/SoftOS-24.0.4-20261128-0403-popsicle-ota.zip"
+        "ota_property_files": "payload_metadata.bin:5482:321175,payload.bin:5482:4952592459,payload_properties.txt:4952597999:156,apex_info.pb:2376:1547,care_map.pb:3970:1445,metadata:69:700,metadata.pb:837:1491",
+        "sha256": "48032ccdfcc5d97018e2e410752bb86b1a582615f9d203ce36ac414b8ca98184",
+        "size": 4952601175,
+        "url": "https://downloads.sourceforge.net/project/softos/24.0.5/SoftOS-24.0.5-20261201-2152-popsicle-ota.zip"
       }
     ],
     "softos": {
       "new": {
         "tr": [
-          "Ekran kapalıyken iki kez dokunarak telefonu uyandırabilirsiniz; isterseniz ekran tam açılmak yerine saat ve bildirimlerle kısık açılır.",
-          "Telefonu kaldırınca ekran karanlık kalır, yalnız parmak izi simgesi görünür; parmağınızı koyunca kilit açılır.",
-          "Yüz tanıma ile kilit açma (Ayarlar › Güvenlik). Banka ve ödeme onaylarında parmak izi kullanılır.",
-          "Ayarlar › Hareketler › Ekran kapalıyken: çift dokunma, kaldırma, kamera kısayolu ve tuş ayarları tek yerde.",
-          "Ayarlar › Tema: hazır renkler, koyu tema, simge şekli, uygulama ızgarası ve tema simgeleri (ilk sürüm)."
+          "Yeni güç menüsü: Kapat ve Yeniden başlat kaydırarak çalışır, yanlışlıkla dokunmayla kapanmaz.",
+          "Yeni ses paneli: ses tuşuna basınca çubuklu kaydırıcı ve yüzde görünür.",
+          "Geniş ses paneli: medya, çağrı, zil, bildirim ve alarm sesi tek kartta; simgeye dokununca o ses kapanır ya da açılır.",
+          "Yeni ses çıkışı sayfası: sesin çıktığı cihaz, ses düzeyi ve cihaz bağlama tek kartta."
         ],
         "en": [
-          "Double-tap the screen while it is off to wake the phone; optionally it shows a dim screen with the clock and notifications instead.",
-          "Lifting the phone keeps the screen dark and shows only the fingerprint icon; place your finger on it to unlock.",
-          "Face unlock (Settings › Security). Banking and payment confirmations use the fingerprint.",
-          "Settings › Gestures › When the screen is off: double tap, lift, camera shortcut and button settings in one place.",
-          "Settings › Theme: preset colors, dark theme, icon shape, app grid and themed icons (first version)."
+          "New power menu: Power off and Restart work by sliding, so an accidental touch cannot turn the phone off.",
+          "New volume panel: pressing a volume key shows a bar slider with the percentage.",
+          "Expanded volume panel: media, call, ring, notification and alarm volume on one card; tap an icon to mute or unmute it.",
+          "New audio output page: the device playing the sound, its volume and connecting a device on one card."
         ]
       },
       "fixed": {
         "tr": [
-          "Güç + Ses açma ve güç tuşunu yaklaşık 3 saniye basılı tutmak güç menüsünü açıyor.",
-          "Uygulama çekmecesi de seçilen simge şeklini kullanıyor.",
-          "Otomatik parlaklık sabit ışıkta artık kendiliğinden inip çıkmıyor.",
-          "Telefoto kameranın eksik görüntü sabitleme (OIS) yazılımı eklendi.",
-          "Ses servisinin ve video işlemcisinin çökmeleri giderildi.",
-          "Yerel güncellemede de kurulum bitince Yeniden başlat düğmesi görünüyor."
+          "Titreşim: ses tuşu tıkı gibi kısa titreşimler artık hep en yüksek güçte çalmıyor, daha yumuşak.",
+          "Titreşim motorunun fabrika kalibrasyonu yükleniyor.",
+          "Arka ekran \"sürekli açık\" kipindeyken telefon uykuya geçebiliyor; bekleme pil tüketimi düştü.",
+          "Arka ekran loş beklerken kilit açmadaki yaklaşık 5 saniyelik gecikme giderildi."
         ],
         "en": [
-          "Power + Volume up and holding the power button for about 3 seconds open the power menu.",
-          "The app drawer now uses the selected icon shape, like the home screen.",
-          "Auto-brightness no longer goes up and down by itself in steady light.",
-          "Added the missing optical image stabilization (OIS) firmware for the telephoto camera.",
-          "Fixed crashes of the audio service and the video processor.",
-          "The Restart button now also appears after installing a local update."
+          "Vibration: short vibrations such as the volume key tick no longer always play at full power; they are gentler.",
+          "The factory calibration of the vibration motor is now loaded.",
+          "The phone can sleep while the rear display is in always-on mode; standby battery drain is lower.",
+          "Fixed the roughly 5-second delay when unlocking while the rear display was dimmed."
         ]
       }
     }
